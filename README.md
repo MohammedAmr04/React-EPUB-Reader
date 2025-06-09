@@ -83,7 +83,33 @@ src/
 - Add more fonts or highlight colors in `App.jsx`.
 - Adjust sticky note styles in `stickynotes/StickyNote.css`.
 
+## Book Server (Optional)
+
+This project includes a simple `book-server` (Node.js/Express) for serving EPUB files or handling downloads. Useful if you want to serve books dynamically or from a backend instead of the `public/` folder.
+
+### Usage
+
+1. Go to the `book-server` directory:
+   ```sh
+   cd book-server
+   ```
+2. Install dependencies:
+   ```sh
+   npm install
+   ```
+3. Start the server:
+   ```sh
+   node server.js
+   ```
+4. Place your EPUB files in `book-server/downloads/`.
+
+You can then update the `url` prop in `App.jsx` to point to your backend, e.g.:
+
+```js
+<ReactReader url="http://localhost:3000/downloads/book_76248.epub" ... />
+```
+
 ## License
 
 MIT
-"# React-EPUB-Reader" 
+"# React-EPUB-Reader"
