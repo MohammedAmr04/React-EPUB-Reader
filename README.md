@@ -30,7 +30,7 @@ A modern, modular EPUB book reader built with React and [react-reader](https://g
 
 1. Clone the repository:
    ```sh
-   git clone <your-repo-url>
+   git clone (https://github.com/MohammedAmr04/React-EPUB-Reader)
    cd Bookreading
    ```
 2. Install dependencies:
